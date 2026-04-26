@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Ventus POS Demo</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <div id="app">
+    <header class="topbar">
+      <h1>Ventus POS Demo</h1>
+    </header>
+
+    <main class="container">
+      <section class="services">
+        <div class="service" data-id="s1">
+          <div class="name">服務 A</div>
+          <div class="price">RM 50</div>
+          <button class="add">加入</button>
+        </div>
+        <div class="service" data-id="s2">
+          <div class="name">服務 B</div>
+          <div class="price">RM 80</div>
+          <button class="add">加入</button>
+        </div>
+      </section>
+
+      <aside class="cart">
+        <h2>購物車</h2>
+        <ul id="cartList"></ul>
+        <div class="total">總計: <span id="total">RM 0</span></div>
+        <button id="payBtn">付款</button>
+      </aside>
+    </main>
+
+    <div id="paymentModal" class="modal hidden">
+      <div class="modal-content">
+        <h3>付款</h3>
+        <div id="summary"></div>
+        <button id="closeModal">關閉</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="/main.js"></script>
+</body>
+</html>
